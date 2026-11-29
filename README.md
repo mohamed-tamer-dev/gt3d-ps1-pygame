@@ -15,9 +15,19 @@ PS1-style 3D arcade racer running in Python and Pygame. Repaired conversion, wit
 - Pygame 2: `pip install pygame`
 
 ## Run
+
+```bash
 git clone https://github.com/<your-username>/gt3d-ps1-pygame.git
 cd gt3d-ps1-pygame
+pip install pygame
 python project.py
+```
+
+Don't have git? Click **Code → Download ZIP** on this page, unzip it, open a terminal in the folder, and run the last two commands.
+
+On macOS or Linux you may need `python3` instead of `python`, and `pip3` instead of `pip`. On Windows, `py project.py` also works.
+
+Run it from inside the project folder, because the game loads its `assets/` folder from there.
 
 Run it from the repository folder, because assets are loaded from the `assets/` folder next to `project.py`.
 
