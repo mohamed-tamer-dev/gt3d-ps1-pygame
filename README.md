@@ -17,7 +17,7 @@ PS1-style 3D arcade racer running in Python and Pygame. Repaired conversion, wit
 ## Run
 
 ```bash
-git clone https://github.com/<your-username>/gt3d-ps1-pygame.git
+git clone https://github.com/mohamed-tamer-dev/gt3d-ps1-pygame
 cd gt3d-ps1-pygame
 pip install pygame
 python project.py
