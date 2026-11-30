@@ -2,7 +2,7 @@
 
 PS1-style 3D arcade racer running in Python and Pygame. Repaired conversion, with a fixed texture loader.
 
-![Gameplay](<img width="960" height="720" alt="gameplay_verification_frames" src="https://github.com/user-attachments/assets/e65365b8-d750-4b44-94d5-877d3cfef331" />)
+![Gameplay](https://github.com/user-attachments/assets/e65365b8-d750-4b44-94d5-877d3cfef331)
 
 ## Features
 - Textured 3D racing rendered entirely in software
