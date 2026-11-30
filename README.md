@@ -61,7 +61,6 @@ A small version counter was also added to `engine/types/pen.py` so colour checks
 ## Credits
 - Texture loader (MOHA-DATALOADER): @canpj
 - Python conversion and repair: @canpj
-- Converted with sb3topy.
 
 ## Legal
 This is a non-commercial fan project. Gran Turismo, PlayStation and related names, logos and artwork belong to their respective owners. No license is granted for the original project's content or third-party assets.
